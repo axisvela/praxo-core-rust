@@ -9,10 +9,9 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core` |
 | Registry | [crates.io](https://crates.io/crates/praxo-core/0.11.1) |
 | Install | `cargo add praxo-core@0.11.1` |
-| Source version | `0.11.1` |
+| Source version | `0.12.0` |
 | Published version | `0.11.1` |
-| Publication status | published |
-| Canonical source tag | [`rust/v0.11.1`](https://github.com/axisvela/praxo-core/tree/rust/v0.11.1) |
+| Publication status | published 0.11.1; source 0.12.0 is unreleased and untagged |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/rust/ |
