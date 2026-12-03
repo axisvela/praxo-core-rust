@@ -85,6 +85,7 @@ Runnable examples live under [`language/rust/examples`](language/rust/examples).
 | [event-sink](language/rust/examples/event-sink) | This example uses published crates.io `praxo-core@0.12.0` to observe agent lifecycle and tool events without coupling the agent to a logging or telemetry backend. |
 | [hitl](language/rust/examples/hitl) | This example uses published crates.io `praxo-core@0.12.0` to demonstrate a write tool that requires human approval: |
 | [identity-policy](language/rust/examples/identity-policy) | This example uses published crates.io `praxo-core@0.12.0` to bind a trusted principal to Core policy authorization. The application owns authentication and principal storage; Core only calls the policy hook. |
+| [kelivela](language/rust/examples/kelivela) | This example uses `praxo-kelivela` with `praxo-core@0.12.0` to open a sandbox session, write and read a UTF-8 file, list entries, execute a command, and close the sandbox. |
 | [live-model](language/rust/examples/live-model) | This source-mode example connects the Rust Core to an OpenAI-compatible endpoint and registers one low-risk `get_time` tool. |
 | [mcp](language/rust/examples/mcp) | This example uses published crates.io `praxo-core@0.12.0` with an in-process `McpHttpTransport`. It needs no server process and no network endpoint. |
 | [provider-fallback](language/rust/examples/provider-fallback) | This example uses published crates.io `praxo-core@0.12.0` to fall back to a second model when the primary model call fails. |
