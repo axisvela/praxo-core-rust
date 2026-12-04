@@ -7,11 +7,11 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Field | Value |
 | --- | --- |
 | Package | `praxo-core` |
-| Registry | [crates.io](https://crates.io/crates/praxo-core/0.13.0) |
-| Install | `cargo add praxo-core@0.13.0` |
+| Registry | [crates.io](https://crates.io/crates/praxo-core/0.14.1) |
+| Install | `cargo add praxo-core@0.14.1` |
 | Source version | `0.14.1` |
-| Published version | `0.13.0` |
-| Publication status | published 0.13.0; source tag rust/v0.14.1 |
+| Published version | `0.14.1` |
+| Publication status | published 0.14.1; source tag rust/v0.14.1 |
 | Canonical source tag | [`rust/v0.14.1`](https://github.com/axisvela/praxo-core/tree/rust/v0.14.1) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
@@ -34,7 +34,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 Install the published package:
 
 ```bash
-cargo add praxo-core@0.13.0
+cargo add praxo-core@0.14.1
 ```
 
 ```rust
