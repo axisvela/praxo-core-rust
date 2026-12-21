@@ -69,7 +69,7 @@ See the [full Rust README](language/rust/README.md) for complete installation, b
 | Gemini model | native (transport seam) | `adapters::gemini`; caller supplies transport; `StreamingModel` via `send_stream` |
 | MCP client | native | `mcp::McpClient`; stdio, plus `McpClient::connect_http` over a caller-supplied `McpHttpTransport` seam for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `harmovela::Sink` |
-| OpenTelemetry sink | native (transport seam) | `adapters::otel::Sink`; caller supplies OTLP/HTTP transport |
+| OpenTelemetry sink | native (transport seam) | `adapters::otel::Sink` and `Metrics`; caller supplies OTLP/HTTP transport |
 | Subagent delegation | native | `delegation::SubagentManager` |
 | Retriever | native | `retriever::Document` and `Retriever` |
 
