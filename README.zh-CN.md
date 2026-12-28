@@ -11,10 +11,10 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `praxo-core` |
 | 注册表 | [crates.io](https://crates.io/crates/praxo-core) |
 | 安装 | `cargo add praxo-core` |
-| 当前源码版本 | `0.26.0` |
+| 当前源码版本 | `0.27.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.26.0; source tag rust/v0.26.0; portable configuration |
-| 规范源码标签 | [`rust/v0.26.0`](https://github.com/axisvela/praxo-core/tree/rust/v0.26.0) |
+| 发布状态 | published 0.26.0; source tag rust/v0.27.0; portable configuration |
+| 规范源码标签 | [`rust/v0.27.0`](https://github.com/axisvela/praxo-core/tree/rust/v0.27.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/rust/) / [English](https://axisvela.github.io/praxo-core/languages/rust/) |
