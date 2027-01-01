@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core` |
 | Registry | [crates.io](https://crates.io/crates/praxo-core) |
 | Install | `cargo add praxo-core` |
-| Current version | `0.27.0` |
+| Current version | `0.28.0` |
 | Registry publication | published |
-| Publication status | published 0.27.0; source tag rust/v0.27.0; portable configuration |
-| Canonical source tag | [`rust/v0.27.0`](https://github.com/axisvela/praxo-core/tree/rust/v0.27.0) |
+| Publication status | published 0.27.0; source tag rust/v0.28.0; portable configuration |
+| Canonical source tag | `rust/v0.28.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/rust/ |
 | License | MIT |
 
@@ -26,7 +26,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 - MCP client: native
 - Harmovela sink: native
 - OpenTelemetry sink: native (transport seam)
-- Subagent delegation: native
+- Subagent delegation: native (governed)
 - Retriever: native
 
 ## Quick start
@@ -70,7 +70,7 @@ See the [full Rust README](language/rust/README.md) for complete installation, b
 | MCP client | native | `mcp::McpClient`; stdio, plus `McpClient::connect_http` over a caller-supplied `McpHttpTransport` seam for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `harmovela::Sink` |
 | OpenTelemetry sink | native (transport seam) | `adapters::otel::Sink` and `Metrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `delegation::SubagentManager` |
+| Subagent delegation | native (governed) | `contract04::delegation::DelegationManager`, `contract04::delegation::Node`; shared `delegation` DTOs; legacy `SubagentManager` removed |
 | Retriever | native | `retriever::Document` and `Retriever` |
 
 ## Examples
